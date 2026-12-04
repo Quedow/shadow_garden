@@ -203,7 +203,7 @@ class AudioProvider extends ChangeNotifier {
 
   void _setPlaylist(List<SongModel> playlist) {
     _playlist = playlist.map((song) => AudioSource.uri(
-      Uri.file(song.data),
+      song.uri != null ? Uri.parse(song.uri!) : Uri.file(song.data),
       tag: MediaItem(
         id: song.id.toString(),
         title: song.title,
