@@ -56,12 +56,6 @@ Unleash the power of Shadow Garden's Smart Sort feature, which ranks songs based
 
 > #Flutter, #Music player, #Database, #Smart sort
 
-## V. Roadmap
-
-<p align="center">
-  <img width="720" alt="Roadmap" src="assets/readme/Shadow_Garden_Roadmap.jpg">
-</p>
-
 ## V. Project Status
 
 - [ ] Work in progress
